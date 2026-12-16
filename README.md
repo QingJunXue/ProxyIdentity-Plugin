@@ -1,4 +1,6 @@
-<h1 align="center">ProxyIdentity</h1>
+<p align="center">
+  <img src="docs/brand/twilight-violet-cover.png" alt="ProxyIdentity · 紫晶传送门与暮色山林" width="100%">
+</p>
 
 <p align="center"><strong>让 Minecraft 服务端看到玩家的真实 IP，而不是代理的地址。</strong></p>
 
@@ -15,6 +17,7 @@
   <a href="#配置示例">配置示例</a> ·
   <a href="#升级指南">从 1.x 升级</a> ·
   <a href="#常见问题">常见问题</a> ·
+  <a href="docs/brand/twilight-violet-logo.png">Logo 原图</a> ·
   <a href="https://github.com/QingJunXue/ProxyIdentity-Plugin/issues">反馈问题</a>
 </p>
 
