@@ -1,0 +1,15 @@
+name: ProxyIdentity
+main: dev.proxyidentity.proxy.BungeeProxyPlugin
+version: 2.0.0
+author: ACJ_DragonDream
+commands:
+  proxyidentity:
+    description: 重载 ProxyIdentity 配置
+    usage: /proxyidentity reload
+    permission: proxyidentity.reload
+permissions:
+  proxyidentity.reload:
+    description: 允许重载 ProxyIdentity 配置
+    default: op
+  proxyidentity.update:
+    description: 登录时接收 ProxyIdentity 更新提示

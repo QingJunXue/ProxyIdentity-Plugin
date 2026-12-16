@@ -1,0 +1,8 @@
+/target/
+/CHANGELOG/
+/.idea/
+/.codegraph/
+/.serena/
+*.iml
+AGENTS.md
+CURRENT_VERSION.txt

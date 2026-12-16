@@ -1,0 +1,8 @@
+{
+  "id": "proxyidentity",
+  "name": "ProxyIdentity",
+  "version": "2.0.0",
+  "description": "Proxy protocol 代理身份与访问控制",
+  "authors": ["ACJ_DragonDream"],
+  "main": "dev.proxyidentity.proxy.VelocityProxyPlugin"
+}

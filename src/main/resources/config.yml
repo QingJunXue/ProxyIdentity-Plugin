@@ -1,0 +1,35 @@
+# ProxyIdentity 配置。修改后重载生效，升级前的首份配置保存在 config.yml.bak。
+config-version: 1
+enabled: true
+debug: false
+
+# 要求可信代理提供 PROXY 头。允许状态查询时，服务器列表仍可直接查询。
+require-header: true
+accept-v1: true
+accept-v2: true
+allow-status: true
+# 等待连接前导数据的超时时间，单位为毫秒。
+timeout-millis: 3000
+
+# 仅填写直接连接服务器的可信代理。可用 IPv4、IPv6、CIDR 或域名。
+# 域名在加载配置时解析。空列表表示不信任任何代理。
+trusted-proxies:
+  - 127.0.0.1
+  - '::1'
+
+# 按客户端真实 IP 过滤。支持 IPv4、IPv6 及对应的 CIDR 网段。
+blocked-ips: []
+# 国家或地区代码采用 ISO 3166-1 两位字母，例如 ['CN', 'NO']。
+# 启用后读取同目录的 GeoIP.mmdb。首次下载完成前或归属地未知时只检查 IP。
+blocked-countries: []
+geoip-enabled: true
+# 可选的 HTTPS 直链，应直接返回未压缩的 MaxMind 国家或城市数据库。
+# 留空关闭自动下载。启用国家过滤并配置直链后，加载时立即异步更新，之后按小时定期更新。
+geoip-url: ''
+geoip-update-hours: 24
+
+# 启动后及每 24 小时异步检查 GitHub 正式版，只提醒控制台和有权限的管理员。
+check-updates: true
+
+# 本平台的 bStats 插件编号，0 表示关闭统计。
+bstats-id: 0
